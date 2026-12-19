@@ -20,7 +20,7 @@ public class S4ProductClient {
                 .getDestination(destinationName)
                 .asHttp();
 
-        return service.getAllProduct() // exact method name from generated code
+        return service.getAllProduct()
                 .top(top)
                 .executeRequest(destination);
     }
