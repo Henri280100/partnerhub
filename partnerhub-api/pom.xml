@@ -196,6 +196,7 @@
 					<configuration>
 						<inputDirectory>${project.basedir}/src/main/resources/edmx</inputDirectory>
 						<outputDirectory>${project.build.directory}/generated-sources/odata</outputDirectory>
+						<serviceNameMappingFile>${project.basedir}/src/main/resources/serviceNameMappings.properties</serviceNameMappingFile>
 						<packageName>com.example.partnerhub_api.vdm</packageName>
 						<deleteOutputDirectory>true</deleteOutputDirectory>
 					</configuration>
